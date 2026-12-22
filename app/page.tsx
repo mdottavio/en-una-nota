@@ -51,6 +51,10 @@ export default function Home() {
         <Link className="textlink" href="/como-jugar">Cómo jugar</Link>
         <Link className="textlink" href="/tv">Usar esta pantalla como tele</Link>
       </div>
+      <div className="links extra">
+        <a className="textlink" href="https://tv-games-zeta.vercel.app/" target="_blank" rel="noopener">Más juegos para la tele</a>
+        <a className="textlink" href="https://github.com/mdottavio/en-una-nota" target="_blank" rel="noopener">Código en GitHub</a>
+      </div>
 
       {results.length > 0 && (
         <section className="card">
