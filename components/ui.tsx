@@ -45,7 +45,7 @@ export function Podium({ players }: { players: { name: string; score: number }[]
 export function JoinCode({ code }: { code: string }) {
   const [qr, setQr] = useState<{ svg: string; host: string } | null>(null);
   useEffect(() => {
-    QRCode.toString(`${location.origin}/j/${code}`, { type: "svg", margin: 1, color: { dark: "#1b1430", light: "#fff6dc" } })
+    QRCode.toString(`${location.origin}/j/${code}`, { type: "svg", margin: 1, color: { dark: "#0e1b3a", light: "#ffffff" } })
       .then((svg) => setQr({ svg, host: location.host }));
   }, [code]);
   return (
