@@ -1261,5 +1261,983 @@
     ]
    }
   ]
+ },
+ {
+  "id": "cuarteto",
+  "nombre": "Cuarteto",
+  "temas": [
+   {
+    "titulo": "Beso a Beso",
+    "artista": "La Mona Jiménez",
+    "videos": [
+     "qaYhPM3EniU",
+     "Xv2vXP7R-KI",
+     "DWCFgLwRQ4o"
+    ]
+   },
+   {
+    "titulo": "El Federal",
+    "artista": "La Mona Jiménez",
+    "videos": [
+     "79fOYmvfk-4",
+     "2vO24GnPKx0",
+     "HfDz-jkgKb0"
+    ]
+   },
+   {
+    "titulo": "Muchacho de Barrio",
+    "artista": "La Mona Jiménez",
+    "videos": [
+     "0x0lzd8virM",
+     "rPzsOUldEuI",
+     "r5U3TioEmJc"
+    ]
+   },
+   {
+    "titulo": "Amor de Compra y Venta",
+    "artista": "La Mona Jiménez",
+    "videos": [
+     "mY1BIafDoRU",
+     "_k2IvgjU_sI",
+     "CacYMiYxTkg"
+    ]
+   },
+   {
+    "titulo": "Lo Mejor del Amor",
+    "artista": "Rodrigo",
+    "videos": [
+     "-eCVEeuhNgo",
+     "oisqmKNjzFk",
+     "glZA97qtUD8"
+    ]
+   },
+   {
+    "titulo": "Ocho Cuarenta",
+    "artista": "Rodrigo",
+    "videos": [
+     "OQnZtrM-ISg",
+     "mrfr4a9tMQU",
+     "7BguN7ZJeas"
+    ]
+   },
+   {
+    "titulo": "Cómo Olvidarla",
+    "artista": "Rodrigo",
+    "videos": [
+     "0DWgBhyPwSs",
+     "59n6vkmpazE",
+     "LWwPNIgTAeI"
+    ]
+   },
+   {
+    "titulo": "Y Voló, Voló",
+    "artista": "Rodrigo",
+    "videos": [
+     "333RJjG1qtk",
+     "R6inERbLBtQ",
+     "psDJl5Z4ma8"
+    ]
+   },
+   {
+    "titulo": "Qué Ironía",
+    "artista": "Rodrigo",
+    "videos": [
+     "3KtT_HmLS8w",
+     "LUv1hYCC5vI",
+     "kivJJgRZoeY"
+    ]
+   },
+   {
+    "titulo": "Yo Tomo Licor",
+    "artista": "La Barra",
+    "videos": [
+     "zz2QnutgfGQ",
+     "2lr8ut9LOcs",
+     "l2-MGB0nr5c"
+    ]
+   },
+   {
+    "titulo": "Un Millón de Rosas",
+    "artista": "La Barra",
+    "videos": [
+     "-xLEDTky6e4",
+     "odIWMEqSHzE",
+     "8OCmVWfblis"
+    ]
+   },
+   {
+    "titulo": "Amor Infiel",
+    "artista": "La Barra",
+    "videos": [
+     "ojasFNTABFs",
+     "SwJ-TDz0uuA",
+     "nEA5zt3SqRk"
+    ]
+   },
+   {
+    "titulo": "Por lo que Yo Te Quiero",
+    "artista": "Walter Olmos",
+    "videos": [
+     "WLOSUri68p0",
+     "u2Vvxngbn9U",
+     "tYz0z0xvNdE"
+    ]
+   },
+   {
+    "titulo": "Intento",
+    "artista": "Ulises Bueno",
+    "videos": [
+     "taR5ENb3Q9w",
+     "KlEP3x9EUcU",
+     "PNK18dtOF8s"
+    ]
+   },
+   {
+    "titulo": "La Morocha",
+    "artista": "Luck Ra ft. BM",
+    "videos": [
+     "mo7MpQZRd5Q",
+     "Nj4iynOI1DI",
+     "mepYvsKtjf4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maria-becerra",
+  "nombre": "María Becerra",
+  "temas": [
+   {
+    "titulo": "High",
+    "artista": "María Becerra",
+    "videos": [
+     "uI7wrb1v_2c",
+     "TjR497Ox180",
+     "2Indk29rH6U"
+    ]
+   },
+   {
+    "titulo": "Animal",
+    "artista": "María Becerra ft. Cazzu",
+    "videos": [
+     "WyXt5mpCDKM",
+     "Uw0FZRTnPLc"
+    ]
+   },
+   {
+    "titulo": "Acaramelao",
+    "artista": "María Becerra",
+    "videos": [
+     "7T3ZNlCLqjY",
+     "NyTE2qT5FHs",
+     "yiG4lf06J20"
+    ]
+   },
+   {
+    "titulo": "Qué Más Pues?",
+    "artista": "J Balvin & María Becerra",
+    "videos": [
+     "z8ySW2bzreQ",
+     "ssXMbJfPnOE",
+     "Ze-S5HXJzwU"
+    ]
+   },
+   {
+    "titulo": "Wow Wow",
+    "artista": "María Becerra ft. Becky G",
+    "videos": [
+     "edvDiF5thbE",
+     "HG3A1Crzr78",
+     "JVPWho8WHvg"
+    ]
+   },
+   {
+    "titulo": "Ojalá",
+    "artista": "María Becerra",
+    "videos": [
+     "CfUfpPgg03Y",
+     "tikpN_AjIVE",
+     "vOapgSfSN1s"
+    ]
+   },
+   {
+    "titulo": "Automático",
+    "artista": "María Becerra",
+    "videos": [
+     "1o99-Xt6h8U",
+     "SN1He1MbKyQ",
+     "KYiuK8lS_hY"
+    ]
+   },
+   {
+    "titulo": "Corazón Vacío",
+    "artista": "María Becerra",
+    "videos": [
+     "bwleqLlAu-Y",
+     "73_HWVH6QF0",
+     "gChUL7ZL7J4"
+    ]
+   },
+   {
+    "titulo": "Adiós",
+    "artista": "María Becerra",
+    "videos": [
+     "_zDkKfNgido",
+     "Qi1ldO__-ns",
+     "MU2G63_8igo"
+    ]
+   },
+   {
+    "titulo": "Primer Aviso",
+    "artista": "María Becerra ft. Ivy Queen",
+    "videos": [
+     "9wgAAroK68o",
+     "uZNYA0o6S8M",
+     "K62ZXZYqzLQ"
+    ]
+   },
+   {
+    "titulo": "Desafiando el Destino",
+    "artista": "María Becerra",
+    "videos": [
+     "IQ4WGexuxIo",
+     "1FJQBcbkH6o",
+     "WiISg8Qj6B0"
+    ]
+   },
+   {
+    "titulo": "Imán (Dos Locos)",
+    "artista": "María Becerra",
+    "videos": [
+     "NCuUsAUCrDE",
+     "9Gjlrd_YqaE",
+     "3BVHzsglnto"
+    ]
+   },
+   {
+    "titulo": "Piscina",
+    "artista": "María Becerra ft. Chencho Corleone",
+    "videos": [
+     "2Lv2NxtBO0o",
+     "vK9AG0gVvnQ",
+     "QXwy-RSB66Q"
+    ]
+   },
+   {
+    "titulo": "Mi Debilidad",
+    "artista": "María Becerra",
+    "videos": [
+     "eMGo0VQIGvA",
+     "XF0LH6euBFw",
+     "-KcB-nrsS4w"
+    ]
+   },
+   {
+    "titulo": "Éxtasis",
+    "artista": "Manuel Turizo & María Becerra",
+    "videos": [
+     "-mDyHVG-KYo",
+     "3U-8lhPnCaY",
+     "MW79oZ8LrVc"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tini",
+  "nombre": "Tini",
+  "temas": [
+   {
+    "titulo": "Miénteme",
+    "artista": "Tini ft. María Becerra",
+    "videos": [
+     "XvLN495Cn08",
+     "eQwBsjLfmq8",
+     "RjJw0MnAXUE"
+    ]
+   },
+   {
+    "titulo": "La Triple T",
+    "artista": "Tini",
+    "videos": [
+     "YnIJIrq0IoI",
+     "K-RItBrIGXE",
+     "0YSaTT1c6aA"
+    ]
+   },
+   {
+    "titulo": "Bar",
+    "artista": "Tini & L-Gante",
+    "videos": [
+     "ZZtZlsb0Sh0",
+     "OydaE34Jhjc",
+     "ZMccqFnDnug"
+    ]
+   },
+   {
+    "titulo": "Fantasi",
+    "artista": "Tini & Beéle",
+    "videos": [
+     "DIE-ji-yeA4",
+     "2zdZp1aY4Nw",
+     "OzvltnisQ88"
+    ]
+   },
+   {
+    "titulo": "Maldita Foto",
+    "artista": "Tini & Manuel Turizo",
+    "videos": [
+     "0LmTUZ1SrIA",
+     "etuKNHoDW9c",
+     "HafJkWjrj_Q"
+    ]
+   },
+   {
+    "titulo": "Cupido",
+    "artista": "Tini",
+    "videos": [
+     "q2nWIBk3J0o",
+     "MuCRqKrbr8E",
+     "4k1fm6YNsg8"
+    ]
+   },
+   {
+    "titulo": "Muñecas",
+    "artista": "Tini ft. La Joaqui",
+    "videos": [
+     "OhPh9L2hoLM",
+     "bXgABqASWxI",
+     "vuTPXmFXrak"
+    ]
+   },
+   {
+    "titulo": "La Loto",
+    "artista": "Tini ft. Becky G",
+    "videos": [
+     "U-Htg7WqWAc",
+     "SJt6fR5Sgb0",
+     "DgR3W3pbpPo"
+    ]
+   },
+   {
+    "titulo": "Carne y Hueso",
+    "artista": "Tini",
+    "videos": [
+     "unYnDoCQ1jc",
+     "gi3KmjPgZ10",
+     "FAjWPvquq9k"
+    ]
+   },
+   {
+    "titulo": "El Último Beso",
+    "artista": "Tini & Tiago PZK",
+    "videos": [
+     "wHwH1gtCqJc",
+     "mJOXtjM1xO4",
+     "iUE8i5M71Oo"
+    ]
+   },
+   {
+    "titulo": "Por el Resto de Tu Vida",
+    "artista": "Christian Nodal & Tini",
+    "videos": [
+     "8owhJqzM1-A",
+     "jZnAXTOoJpg",
+     "WuVJMfhpdUk"
+    ]
+   },
+   {
+    "titulo": "Fresa",
+    "artista": "Tini & Lalo Ebratt",
+    "videos": [
+     "X1jVCJgx2YA",
+     "ABVxFSuVH0s",
+     "JmeyoMooJPY"
+    ]
+   },
+   {
+    "titulo": "Oye",
+    "artista": "Tini & Sebastián Yatra",
+    "videos": [
+     "azfKhDMIrZo",
+     "nK4YEULDXMw",
+     "sfEqZofldvA"
+    ]
+   },
+   {
+    "titulo": "Suéltate el Pelo",
+    "artista": "Tini",
+    "videos": [
+     "BzhgKQnc6y0",
+     "JqaVr7OxJqM",
+     "KdowvGaW07g"
+    ]
+   },
+   {
+    "titulo": "Consejo de Amor",
+    "artista": "Tini ft. Morat",
+    "videos": [
+     "GDy4Pd1zFvU",
+     "8ldh8PuAd8A",
+     "f8whZ9nMBJg"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lali",
+  "nombre": "Lali",
+  "temas": [
+   {
+    "titulo": "Disciplina",
+    "artista": "Lali",
+    "videos": [
+     "prVx85jJvR4",
+     "A62o0V6PdCE",
+     "rOZpmFZ-5eU"
+    ]
+   },
+   {
+    "titulo": "N5",
+    "artista": "Lali",
+    "videos": [
+     "NK0UxefkGxs",
+     "pHklWLaED60",
+     "Ozc_Dy-5PYU"
+    ]
+   },
+   {
+    "titulo": "Diva",
+    "artista": "Lali",
+    "videos": [
+     "37rAdWvGreY",
+     "S-eGusGSu8w",
+     "kQjDqU3kIdI"
+    ]
+   },
+   {
+    "titulo": "2 Son 3",
+    "artista": "Lali",
+    "videos": [
+     "uY1Z26_1Hy8",
+     "2l3adeGhZ7Y",
+     "k_240CA8-O8"
+    ]
+   },
+   {
+    "titulo": "Quiénes Son?",
+    "artista": "Lali",
+    "videos": [
+     "MWL_TP3iTd4",
+     "UieZOcOzgoM",
+     "LTi7uMvRQ5M"
+    ]
+   },
+   {
+    "titulo": "Motiveishon",
+    "artista": "Lali",
+    "videos": [
+     "kYw5Ehr1y6I",
+     "eq1Cq6iZNwg",
+     "3lDV-8fC14g"
+    ]
+   },
+   {
+    "titulo": "Obsesión",
+    "artista": "Lali",
+    "videos": [
+     "_eJoCYPdBS0",
+     "AHAiTtSz5to",
+     "FTlFi9VpFJQ"
+    ]
+   },
+   {
+    "titulo": "Cómo Dormiste?",
+    "artista": "Lali",
+    "videos": [
+     "9GWI7I4NAbo",
+     "T6mrc3wH_28",
+     "T9hBORPjvsc"
+    ]
+   },
+   {
+    "titulo": "Corazón Perdido",
+    "artista": "Lali",
+    "videos": [
+     "uPNkW_FQVY4",
+     "7DlLIsbJSsw",
+     "s3qtsMFYhRY"
+    ]
+   },
+   {
+    "titulo": "Fanático",
+    "artista": "Lali",
+    "videos": [
+     "So2kJ8_-gok",
+     "JxSGttYK7zA",
+     "2PRy0ccz4Qc"
+    ]
+   },
+   {
+    "titulo": "Soy",
+    "artista": "Lali",
+    "videos": [
+     "BN3r23id0aU",
+     "1MuLicNUK4Y",
+     "6ANFW3FeXAc"
+    ]
+   },
+   {
+    "titulo": "A Bailar",
+    "artista": "Lali",
+    "videos": [
+     "yXVsnLevLEs",
+     "0_g9QqeIejk",
+     "zt7lhcx10Gc"
+    ]
+   },
+   {
+    "titulo": "Boomerang",
+    "artista": "Lali",
+    "videos": [
+     "682rskx3Rtw",
+     "enlDVSd0Sj0",
+     "tYmHrrq9y3c"
+    ]
+   },
+   {
+    "titulo": "Una Na",
+    "artista": "Lali",
+    "videos": [
+     "7P99L4lzMQs",
+     "1ZNRTPSMyj8",
+     "nriSzr2gwoc"
+    ]
+   },
+   {
+    "titulo": "Asesina",
+    "artista": "Lali",
+    "videos": [
+     "pUhUUQD-g44",
+     "aOojBAJbIIc",
+     "DZbo7b6kPxg"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "emilia",
+  "nombre": "Emilia",
+  "temas": [
+   {
+    "titulo": "La Original",
+    "artista": "Emilia & Tini",
+    "videos": [
+     "5GBLBcHNKEg",
+     "_xM7VWCqLcc",
+     "rIcZ6X0jIl4"
+    ]
+   },
+   {
+    "titulo": "Como Si No Importara",
+    "artista": "Emilia ft. Duki",
+    "videos": [
+     "6sTcxC18F-U",
+     "TxtLk2IeoE0",
+     "00uPgn-8Nvg"
+    ]
+   },
+   {
+    "titulo": "Quieres",
+    "artista": "Emilia ft. Aitana",
+    "videos": [
+     "g7jseWF3hL4",
+     "k-RoPmzJ0sw",
+     "rAH-9zO5zyU"
+    ]
+   },
+   {
+    "titulo": "Cuatro Veinte",
+    "artista": "Emilia",
+    "videos": [
+     "SG3dSWd5t6c",
+     "N3lLS6aRbSc",
+     "YMjMK7Wrbag"
+    ]
+   },
+   {
+    "titulo": "La Chain",
+    "artista": "Emilia",
+    "videos": [
+     "yzTk-Y6SM74",
+     "S9ri2ZVbqS8",
+     "gvEsYVBmMnc"
+    ]
+   },
+   {
+    "titulo": "Rápido Lento",
+    "artista": "Emilia & Tiago PZK",
+    "videos": [
+     "JUnvfTQYx98",
+     "r8pSmJP36c8",
+     "523MkiHanys"
+    ]
+   },
+   {
+    "titulo": "No Soy Yo",
+    "artista": "Emilia ft. Darell",
+    "videos": [
+     "gmVSUC2AbWY",
+     "ZNhGErFBR_I",
+     "2CAbQ0TaOaI"
+    ]
+   },
+   {
+    "titulo": "Jagger",
+    "artista": "Emilia",
+    "videos": [
+     "IdiOKq9AImo",
+     "0bgWUD8lakU",
+     "uz2wkDKcngU"
+    ]
+   },
+   {
+    "titulo": "GTA",
+    "artista": "Emilia",
+    "videos": [
+     "u61hJHutEFs",
+     "uZ5TFdTqOiQ"
+    ]
+   },
+   {
+    "titulo": "No Se Ve",
+    "artista": "Emilia ft. Ludmilla",
+    "videos": [
+     "5GBLBcHNKEg",
+     "fLzU21ltH4U",
+     "dGenaxZ_Nhw"
+    ]
+   },
+   {
+    "titulo": "Exclusive",
+    "artista": "Emilia",
+    "videos": [
+     "k-RoPmzJ0sw"
+    ]
+   },
+   {
+    "titulo": "Perdonarte, ¿Para Qué?",
+    "artista": "Los Ángeles Azules & Emilia",
+    "videos": [
+     "beH6uqy6Xsw",
+     "RK7zBRXI_68",
+     "CaSCapHZhc0"
+    ]
+   },
+   {
+    "titulo": "Blackout",
+    "artista": "Emilia ft. Tini",
+    "videos": [
+     "YUWKAzgm2GY",
+     "aKn0gW3IWyU",
+     "WMfOaOSz0R4"
+    ]
+   },
+   {
+    "titulo": "De Enero a Diciembre",
+    "artista": "Emilia & Rusherking",
+    "videos": [
+     "HqZUXS1-PFI",
+     "iHfULqiypWA",
+     "DyU5zKsi28Q"
+    ]
+   },
+   {
+    "titulo": "Intoxicao",
+    "artista": "Emilia & Nicki Nicole",
+    "videos": [
+     "VwjnFAP4uQI",
+     "yjD2xtUSsss",
+     "dPjA_lBdoU0"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "nicki-nicole",
+  "nombre": "Nicki Nicole",
+  "temas": [
+   {
+    "titulo": "Wapo Traketero",
+    "artista": "Nicki Nicole",
+    "videos": [
+     "zqfws5Di4Mg",
+     "0wLrPWueUJI"
+    ]
+   },
+   {
+    "titulo": "Colocao",
+    "artista": "Nicki Nicole",
+    "videos": [
+     "D4bYodYZeLA",
+     "kh1sF-sbkbw",
+     "iJjOINsvk5Y"
+    ]
+   },
+   {
+    "titulo": "Mala Vida",
+    "artista": "Nicki Nicole",
+    "videos": [
+     "zqfws5Di4Mg",
+     "aRh8QJoXkGQ",
+     "cmfk-Wb03r4"
+    ]
+   },
+   {
+    "titulo": "Verte",
+    "artista": "Nicki Nicole ft. Dread Mar I",
+    "videos": [
+     "efvl02bTTYM"
+    ]
+   },
+   {
+    "titulo": "Mamichula",
+    "artista": "Trueno & Nicki Nicole",
+    "videos": [
+     "NUteQQCMa_k",
+     "SCurYWJtir8",
+     "nqPCI7pPi1Q"
+    ]
+   },
+   {
+    "titulo": "Años Luz",
+    "artista": "Nicki Nicole",
+    "videos": [
+     "pXDFqT6eohE",
+     "YPiE6ropWFY",
+     "UbNBSM3mcDk"
+    ]
+   },
+   {
+    "titulo": "Plegarias",
+    "artista": "Nicki Nicole",
+    "videos": [
+     "SsWxtt0_O_g",
+     "wjWN7trBAG8",
+     "mNMvEegeDHM"
+    ]
+   },
+   {
+    "titulo": "Baby",
+    "artista": "Nicki Nicole",
+    "videos": [
+     "9-t8HE-yR2I",
+     "9ysVpGtSkgk",
+     "y0hyq-tLOZM"
+    ]
+   },
+   {
+    "titulo": "Parte de Mí",
+    "artista": "Nicki Nicole",
+    "videos": [
+     "LoptSvDxncE",
+     "MOzPZeGn8eM",
+     "xnUhLeKkqYE"
+    ]
+   },
+   {
+    "titulo": "Toa la Vida",
+    "artista": "Nicki Nicole ft. Mora",
+    "videos": [
+     "UYIL1H6ZLyI",
+     "ATqVV26rbj0",
+     "aRh8QJoXkGQ"
+    ]
+   },
+   {
+    "titulo": "Me Has Dejado",
+    "artista": "Nicki Nicole ft. Delaossa",
+    "videos": [
+     "GLsWndT0uoc",
+     "i73MhnfB7zc",
+     "ZQqKOo33M_U"
+    ]
+   },
+   {
+    "titulo": "Cuando Te Veo",
+    "artista": "Nicki Nicole",
+    "videos": [
+     "WdsMWRCvgYk",
+     "TtSisdMb7EA"
+    ]
+   },
+   {
+    "titulo": "8 AM",
+    "artista": "Nicki Nicole ft. Young Miko",
+    "videos": [
+     "jWIBEyT70-E",
+     "kZqyEDU-Bls",
+     "XPS8ofADQRY"
+    ]
+   },
+   {
+    "titulo": "Ojos Verdes",
+    "artista": "Nicki Nicole",
+    "videos": [
+     "2u4wdfTPyks",
+     "1ZaYFmJBn8I",
+     "J3edrx6RlQc"
+    ]
+   },
+   {
+    "titulo": "Sabe",
+    "artista": "Nicki Nicole ft. Rauw Alejandro",
+    "videos": [
+     "HDfwVxahuSA",
+     "xVdOW_Td4e4",
+     "1T43PlHQDmE"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cuarteto-nuevo",
+  "nombre": "Cuarteto de ahora",
+  "temas": [
+   {
+    "titulo": "Mónaco",
+    "artista": "DesaKTa2",
+    "videos": [
+     "OofkFIcvrGU",
+     "nCN2C2yT3tQ",
+     "_iinn-P37Wo"
+    ]
+   },
+   {
+    "titulo": "La Diabla",
+    "artista": "DesaKTa2",
+    "videos": [
+     "H_QW6cKVcD0",
+     "fInOlVMr2Ys",
+     "S3ucwKN8W10"
+    ]
+   },
+   {
+    "titulo": "Mejor o Peor",
+    "artista": "DesaKTa2 ft. Valen Vargas",
+    "videos": [
+     "oONzHtWtw6U",
+     "ZEbaYEZbMmg",
+     "isTEKg4S_WE"
+    ]
+   },
+   {
+    "titulo": "Ay Bonita",
+    "artista": "DesaKTa2",
+    "videos": [
+     "-51XvHIJMYg",
+     "vK1WnyaO84Y",
+     "hFu-5EbcgbI"
+    ]
+   },
+   {
+    "titulo": "Tinta 90",
+    "artista": "DesaKTa2",
+    "videos": [
+     "F9kE6uDyLt8",
+     "ecGvXd5ztwk",
+     "y_jS80PuyUo"
+    ]
+   },
+   {
+    "titulo": "Amantes o Desconocidos",
+    "artista": "La K'onga",
+    "videos": [
+     "pPK_Ox8zSWA",
+     "hR-Feo4hW2c"
+    ]
+   },
+   {
+    "titulo": "Punto Final",
+    "artista": "La K'onga",
+    "videos": [
+     "Ew9BOKV4p38",
+     "K6MLv2e3whU",
+     "SzeTVANim_I"
+    ]
+   },
+   {
+    "titulo": "Una Noche",
+    "artista": "La K'onga",
+    "videos": [
+     "IREft_z9I2Y",
+     "BuzGQvZTwvg",
+     "RRcuVnRflGw"
+    ]
+   },
+   {
+    "titulo": "La Cabaña",
+    "artista": "La K'onga",
+    "videos": [
+     "4dHiCtG-TMY",
+     "zwp2MG9yH8w",
+     "FUJz8gIbgmI"
+    ]
+   },
+   {
+    "titulo": "Ya No Vuelvas",
+    "artista": "La K'onga ft. Luck Ra",
+    "videos": [
+     "Mroued07Z2U",
+     "yl0sFXGVJ2Q",
+     "u-qu_C6U2q8"
+    ]
+   },
+   {
+    "titulo": "Llamame Loco",
+    "artista": "Q' Lokura",
+    "videos": [
+     "l4fKOuTB124",
+     "zLY2qTh7WJQ",
+     "wmSAnFuDfvo"
+    ]
+   },
+   {
+    "titulo": "El Científico",
+    "artista": "Q' Lokura",
+    "videos": [
+     "P569tEYqy9o",
+     "R3M2YDTnI8I",
+     "wSuN_vQmB8g"
+    ]
+   },
+   {
+    "titulo": "La Cola",
+    "artista": "Q' Lokura",
+    "videos": [
+     "U-IL1D9z9VE",
+     "nbAJ1LBNlB4",
+     "GYP1kr0HI0s"
+    ]
+   },
+   {
+    "titulo": "Miel",
+    "artista": "Q' Lokura",
+    "videos": [
+     "Exnn1LtwpuM",
+     "zgpi_WTekRc",
+     "FeutlAfIiyQ"
+    ]
+   },
+   {
+    "titulo": "Espejo",
+    "artista": "Q' Lokura",
+    "videos": [
+     "Y1md8cK69YE",
+     "f_Lu-HhTQ14",
+     "4WMv3i6aPEE"
+    ]
+   }
+  ]
  }
 ]
