@@ -63,6 +63,11 @@ button { cursor: pointer; touch-action: manipulation; }
 .join label { font-weight: 700; }
 input, select { min-height: 52px; border-radius: 999px; border: 2px solid var(--trazo); background: var(--pino); color: var(--papel); padding: 8px 18px; min-width: 0; }
 input:focus, select:focus { border-color: var(--oro); }
+select {
+  appearance: none; -webkit-appearance: none; padding-right: 46px; cursor: pointer;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%23ffd166' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat; background-position: right 20px center; background-size: 12px 8px;
+}
 .join input { flex: 1; font-size: 1.3rem; font-weight: 700; width: 100%; }
 .join .row { flex-wrap: nowrap; }
 .join .row input { letter-spacing: .15em; }
