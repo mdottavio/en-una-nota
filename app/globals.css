@@ -107,6 +107,9 @@ select {
 
 /* Cómo jugar */
 .links { display: flex; justify-content: center; flex-wrap: wrap; column-gap: 8px; }
+.links.extra { margin-top: -18px; }
+.links.extra .textlink { font-size: .9rem; font-weight: 500; color: var(--suave); text-decoration-color: var(--trazo); }
+.links.extra .textlink:hover { color: var(--papel); text-decoration-color: var(--oro); }
 .doc { gap: 20px; }
 .doc .back { font-weight: 700; color: var(--oro); align-self: flex-start; padding: 6px 0; }
 .doc section { display: flex; flex-direction: column; gap: 10px; scroll-margin-top: 16px; }
